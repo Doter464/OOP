@@ -1,0 +1,24 @@
+Test Cases:
+
+1. Deposit Test
+   Input: deposit(1000)
+   Expected: balance = 1000
+
+2. Withdraw Test
+   Input: withdraw(200)
+   Expected: balance = 800
+
+3. Overdraw Test
+   Input: withdraw(2000)
+   Expected: "Insufficient funds!"
+
+4. Operator + Test
+   Input: acc + 500
+   Expected: balance increases
+
+5. Operator - Test
+   Input: acc - 300
+   Expected: balance decreases
+
+6. Transaction History
+   Expected: list of all transactions printed
